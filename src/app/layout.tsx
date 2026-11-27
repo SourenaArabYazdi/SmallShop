@@ -3,34 +3,35 @@ import localFont from 'next/font/local';
 import "./globals.css";
 import Providers from './Provider';
 import { CartProvider } from "./Website/CartContext/Card";
+import ChatBot from "./Website/ChatBot/ChatBot";
 
 const geistSans = localFont({
   src: [
     {
-      path: '../../public/fonts/Geist-Regular.woff2', 
+      path: '../../public/fonts/Geist-Regular.woff2',
       weight: '400',
       style: 'normal',
     },
     {
-      path: '../../public/fonts/Geist-Bold.woff2', 
+      path: '../../public/fonts/Geist-Bold.woff2',
       weight: '700',
       style: 'normal',
     },
-   
+
   ],
-  variable: '--font-geist-sans', 
-  display: 'swap', 
+  variable: '--font-geist-sans',
+  display: 'swap',
 });
 
 
 const geistMono = localFont({
   src: [
     {
-      path: '../../public/fonts/GeistMono-Regular.woff2', 
+      path: '../../public/fonts/GeistMono-Regular.woff2',
       weight: '400',
       style: 'normal',
     },
-  
+
   ],
   variable: '--font-geist-mono',
   display: 'swap',
@@ -55,6 +56,7 @@ export default function RootLayout({
          <CartProvider>
              <Providers >
                {children}
+               <ChatBot />
             </Providers>
          </CartProvider>
       </body>
