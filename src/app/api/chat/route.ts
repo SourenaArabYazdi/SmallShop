@@ -19,7 +19,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "messages is required." }, { status: 400 });
   }
 
-  // فقط آخرین پیام کاربر مهم است (بات قانون‌محور حافظه ندارد)
+
   const lastUser = [...(body.messages as ChatMessage[])]
     .reverse()
     .find((m) => m?.role === "user" && typeof m.content === "string");
@@ -30,7 +30,7 @@ export async function POST(req: Request) {
 
   const reply = getReply(lastUser.content.slice(0, MAX_CHARS));
 
-  // کمی تاخیر تا حالت «در حال تایپ» دیده شود (برای طبیعی‌تر شدن)
+
   await new Promise((resolve) => setTimeout(resolve, 600));
 
   return NextResponse.json({ reply });

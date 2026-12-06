@@ -44,7 +44,7 @@ export default function ChatBot() {
       const res = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        // پیام خوش‌آمدگویی به سرور فرستاده نمی‌شود
+
         body: JSON.stringify({ messages: next.filter((m) => m !== WELCOME) }),
       });
 

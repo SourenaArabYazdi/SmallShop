@@ -1,12 +1,6 @@
 import { products, Product } from "@/app/Website/Header/data/products";
 
-/**
- * بات قانون‌محور فروشگاه (بدون هوش مصنوعی، بدون API Key، بدون اینترنت)
- * پیام کاربر را بررسی می‌کند، کلمه‌های کلیدی را پیدا می‌کند و جواب آماده می‌دهد.
- *
- * برای اضافه کردن سوال جدید: یک آیتم به آرایه INTENTS اضافه کن.
- * برای اضافه کردن اسم دیگر برای یک محصول: آرایه PRODUCT_ALIASES را ویرایش کن.
- */
+
 
 type Lang = "fa" | "en";
 type Text = { fa: string; en: string };
